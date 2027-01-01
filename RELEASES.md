@@ -4,7 +4,8 @@ Every published on-premise release, newest first.
 
 | Version | Date | Status | Setup SHA-256 | Notes |
 |---|---|---|---|---|
-| [1.12.2](https://github.com/ESLAMMOHAMEDZAYED/m365cc-onprem-releases/releases/tag/v1.12.2) (`1.12.2+dfd871e8`) | 2026-12-28 | Released (latest) | `7eec86e0d078ce3046dcc1e8507f19de910fc9eaa9925aebabb1dfc7082142e4` | Release notes are shown in the product (Support > What's New) and on the website. |
+| [1.12.3](https://github.com/ESLAMMOHAMEDZAYED/m365cc-onprem-releases/releases/tag/v1.12.3) (`1.12.3+34363d97`) | 2027-01-01 | Released (latest) | `f0b0df7efb6a6bbd40a6af391f741e2751b9a0269066c5c43e842b8151476cf7` | Release notes are shown in the product (Support > What's New) and on the website. |
+| [1.12.2](https://github.com/ESLAMMOHAMEDZAYED/m365cc-onprem-releases/releases/tag/v1.12.2) (`1.12.2+dfd871e8`) | 2026-12-28 | Released | `7eec86e0d078ce3046dcc1e8507f19de910fc9eaa9925aebabb1dfc7082142e4` | Release notes are shown in the product (Support > What's New) and on the website. |
 | [1.12.1](https://github.com/ESLAMMOHAMEDZAYED/m365cc-onprem-releases/releases/tag/v1.12.1) (`1.12.1+6ec633e8`) | 2026-12-28 | Released | `d6c836a728e74b0b3ab851775be485da3259377a6b025ba2ea0a5ba993cbfc82` | Release notes are shown in the product (Support > What's New) and on the website. |
 | [1.12.0](https://github.com/ESLAMMOHAMEDZAYED/m365cc-onprem-releases/releases/tag/v1.12.0) (`1.12.0+d10cde8a`) | 2026-12-27 | Released | `dd5164bf7060d653316b1b8cce5ab2786f1ecaf45d3bccc217e132449df7c554` | Release notes are shown in the product (Support > What's New) and on the website. |
 | [1.11.2](https://github.com/ESLAMMOHAMEDZAYED/m365cc-onprem-releases/releases/tag/v1.11.2) (`1.11.2+3055cd65`) | 2026-12-27 | Released | `e586038a220ac9f2e4d363006f84cf5bec99a2711bcaac71955e965c8fb23328` | Release notes are shown in the product (Support > What's New) and on the website. |
